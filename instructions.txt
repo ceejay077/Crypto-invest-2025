@@ -1,0 +1,202 @@
+Create a sophisticated, dark-themed landing page for a Sri Lankan crypto investment mentorship service. The design should feel premium, futuristic, and trustworthy with dramatic lighting effects and 3D elements.
+Design Style & Aesthetics:
+
+Color Scheme:
+
+Primary: Deep black/charcoal background (#0a0a0a to #1a1a1a)
+Accent: Neon lime/yellow (#d4ff00) for CTAs and highlights
+Secondary accents: Deep green glows, subtle gradients
+Text: White and light gray for contrast
+
+
+Visual Effects:
+
+Soft green/yellow radial glows behind sections
+3D rendered objects (abstract geometric shapes, glass-like materials)
+Subtle blur and glassmorphism effects
+Smooth fade-in animations on scroll
+Dramatic spotlighting effects
+
+
+Typography: Modern sans-serif, large bold headlines, plenty of breathing room
+
+
+Hero Section:
+
+Full-screen dark background with dramatic green glow emanating from center
+Large, bold headline (white text):
+
+"Start Your Crypto Journey"
+"with Expert Guidance"
+
+
+Subheadline (gray text): "Join 500+ Sri Lankans investing in crypto with 90% success rate signals. Get 5 USDT free + lifetime VIP access for just ₨5,000"
+Bright neon yellow CTA button: "Get Started" with hover glow effect
+Small trust indicators below: "✓ 90% Success Rate  ✓ Daily Signals  ✓ Full Support"
+Abstract 3D element on the right side (glass/crystal-like shape with green glow)
+
+
+Vision Section:
+
+Dark background with subtle green gradient glow
+Section title (white): "Why Choose Our Crypto Signals?"
+Body text explaining the problem: "In Sri Lanka, many want to invest in crypto but don't know where to start. We make it simple, safe, and profitable."
+3D rendered abstract object (sphere, geometric shape) floating on the right with soft lighting
+Yellow CTA button: "Learn More"
+
+
+Features Grid (3 Cards):
+Layout: Three cards in a row with different styling
+Card 1 (Dark green with graph):
+
+Title: "AI Trading Bots"
+Small bar chart graphic showing upward trend
+Text: "Our bots analyze 1000+ coin pairs in seconds to find the most profitable trades"
+Dark background with subtle grid pattern
+
+Card 2 (Dark green with candlestick chart):
+
+Title: "90% Success Rate"
+Candlestick chart visualization
+Text: "Proven track record with daily signals that deliver consistent results"
+
+Card 3 (Bright neon yellow - standout card):
+
+Title: "Complete Beginner Package"
+Bold graphic element (bars/stats visualization)
+Text: "Everything you need: 5 USDT investment + VIP group + Full setup support + Video tutorials"
+This card should be the most visually prominent
+
+
+Services Section:
+
+Title: "What You Get for ₨5,000"
+Dark background with large 3D geometric objects (cubes, rectangular forms) with soft green/white lighting
+Three service blocks with icons:
+
+
+Complete Setup Support
+
+"We guide you from Binance app download to your first trade"
+3D cube element
+
+
+VIP Signals Group
+
+"Daily trading signals in Telegram/WhatsApp with real-time updates"
+3D layered blocks element
+
+
+LKR to USDT Help
+
+"Step-by-step guidance to safely convert your rupees to crypto"
+3D geometric element
+
+
+
+
+Proof Section:
+
+Title: "Trusted by Sri Lankan Traders"
+Subtitle: "Our AI-powered signals deliver consistent results for beginners and experts alike"
+Three proof cards with dark backgrounds and subtle glows:
+
+Card 1: "Seamless Support"
+
+Star rating: ★★★★★
+Mini testimonial or stat
+Background: dark with green glow
+
+Card 2: "Daily Signals"
+
+Candlestick chart graphic
+"Fresh opportunities every single day with detailed entry/exit points"
+Background: dark with chart visualization
+
+Card 3: "Results Delivered"
+
+Line graph showing growth
+"90% accuracy delivering consistent profits to our community"
+Background: dark with green gradient
+
+
+Stats Section:
+
+Title: "Our Track Record"
+Three stat cards in a row:
+
+Card 1 (Neon yellow):
+
+Large number with icon
+"500+ Active Members"
+Description: "Sri Lankans already investing with us"
+
+Card 2 (Dark with white text):
+
+Large number: "175.6m"
+Description: "Total trading volume processed through our signals"
+
+Card 3 (Bright red/orange):
+
+"90% Success Rate"
+Description: "Verified profitable signal accuracy"
+Yellow CTA button below: "Join Now"
+
+
+Pricing/Offer Section:
+
+Dark background with green radial glow
+Title (white, large): "Ready to Start Your Crypto Journey?"
+Subtitle: "Get everything you need for just ₨5,000"
+Prominent pricing box (semi-transparent dark card):
+
+"₨5,000 One-Time Fee"
+Includes:
+
+✓ 5 USDT Free Investment Credit
+✓ Lifetime VIP Signals Access
+✓ AI Bot Trading Signals Daily
+✓ Complete Binance Setup Help
+✓ Video Tutorials Library
+✓ LKR to USDT Conversion Guide
+✓ 1-on-1 Video Call Support
+
+
+
+
+Large neon yellow button: "Join VIP Group"
+
+
+Final CTA Section:
+
+Dramatic green glow background (strongest glow effect on page)
+Title (white, centered, large): "Let's Connect and Start Trading"
+Neon yellow button: "Get Started"
+Footer below with minimal links:
+
+About | Services | Support | Contact
+Social media icons
+Copyright text
+
+
+
+
+Technical Requirements:
+
+Smooth scroll animations (elements fade in as you scroll)
+Hover effects on cards (subtle lift and glow increase)
+CTA buttons have pulsing glow effect
+Mobile-first responsive design
+Fast loading with optimized images
+WhatsApp floating button (bottom right, green)
+Particles or subtle animated background effect (optional)
+
+3D Elements Style:
+
+Glass/translucent materials
+Soft reflections and refractions
+Green/yellow rim lighting
+Abstract geometric shapes (cubes, spheres, irregular forms)
+Professional and minimalist (not overly decorative)
+
+for CTA use whatsapp button to chat with +9479153971
